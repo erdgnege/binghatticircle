@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  --starlight-gold: #C9A96E;
+  --starlight-blue: #4A90D9;
+  --deep-black: #0A0A0A;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--deep-black);
+  overflow-x: hidden;
+  color: white;
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--deep-black); }
+::-webkit-scrollbar-thumb { background: #1a1a1a; border-radius: 10px; }
+::-webkit-scrollbar-thumb:hover { background: var(--starlight-gold); }
+
+* {
+  transition: border-color 0.4s ease, box-shadow 0.4s ease;
+}
+
+iframe {
+  filter: grayscale(1) invert(0.9) contrast(1.1) brightness(0.8);
+}
+
+.text-gold { color: var(--starlight-gold); }
+.bg-gold { background-color: var(--starlight-gold); }
+.border-gold { border-color: var(--starlight-gold); }
+
+.gold-glow { box-shadow: 0 0 40px rgba(201, 169, 110, 0.15); }
+.gold-glow-hover:hover { box-shadow: 0 0 60px rgba(201, 169, 110, 0.25); }
