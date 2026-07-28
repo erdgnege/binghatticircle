@@ -11,11 +11,14 @@ export default function InquiryForm({ setNotification }) {
     const formData = new FormData(e.target);
     const data = Object.fromEntries(formData);
 
-    // Simulate API call
-    await new Promise(r => setTimeout(r, 1500));
-
     if (data.name && data.email && data.phone) {
-      setNotification({ type: "success", message: "Thank you! Your interest has been registered. Our team will contact you shortly." });
+      const subject = encodeURIComponent("New Inquiry from Binghatti Starlight");
+      const body = encodeURIComponent(
+        `Name: ${data.name}\nEmail: ${data.email}\nPhone: ${data.phone}\nUnit Type: ${data.unit}\nMessage: ${data.message}`
+      );
+      window.location.href = `mailto:info@dprealestate.org?subject=${subject}&body=${body}`;
+      
+      setNotification({ type: "success", message: "Opening your email client..." });
       e.target.reset();
     } else {
       setNotification({ type: "error", message: "Please fill in all required fields." });

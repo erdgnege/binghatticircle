@@ -5,7 +5,7 @@ export default function ContactButtons() {
   return (
     <div className="fixed bottom-10 right-10 z-40 flex flex-col gap-4">
       <motion.a
-        href="tel:+97180015"
+        href="tel:+34625766008"
         whileHover={{ scale: 1.1 }}
         whileTap={{ scale: 0.95 }}
         className="w-14 h-14 rounded-full bg-white flex items-center justify-center shadow-[0_4px_20px_rgba(0,0,0,0.3)]"
@@ -14,7 +14,7 @@ export default function ContactButtons() {
         <Phone size={20} className="text-black" />
       </motion.a>
       <motion.a
-        href="https://wa.me/97180015?text=I%20am%20interested%20in%20Binghatti%20Starlight"
+        href="https://wa.me/34625766008?text=I%20am%20interested%20in%20Binghatti%20Starlight"
         target="_blank"
         rel="noopener noreferrer"
         whileHover={{ scale: 1.1 }}
