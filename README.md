@@ -1,5 +1,7 @@
 # Binghatti Starlight - DP Real Estate
 
+![Binghatti Starlight](./public/hero1.jpg)
+
 A modern, luxurious real estate web application for the Binghatti Starlight project in Jumeirah Village Circle (JVC), Dubai. Built with React, Vite, Tailwind CSS, and Framer Motion.
 
 ## Features
